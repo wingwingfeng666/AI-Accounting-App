@@ -1,0 +1,24 @@
+{
+  "name": "ai-accounting-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wingwingfeng666/AI-Accounting-App.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/wingwingfeng666/AI-Accounting-App/issues"
+  },
+  "homepage": "https://github.com/wingwingfeng666/AI-Accounting-App#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

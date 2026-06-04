@@ -1,0 +1,8 @@
+node_modules/
+frontend/node_modules/
+.next/
+frontend/.next/
+.env
+.env.local
+*.log
+AI-Accounting-App.lnk
